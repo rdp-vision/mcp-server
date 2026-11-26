@@ -1,0 +1,12 @@
+{
+  "inputs": [
+    { "type": "promptString", "id": "rdpv-key", "description": "Rdp.Vision API key", "password": true }
+  ],
+  "servers": {
+    "rdp-vision": {
+      "type": "http",
+      "url": "https://rdp.vision/mcp",
+      "headers": { "Authorization": "Bearer ${input:rdpv-key}" }
+    }
+  }
+}

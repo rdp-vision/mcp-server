@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "vision.rdp/servers",
+  "description": "Order and manage Windows RDP and Linux VPS servers paid with crypto: deploy, power, renew, top up.",
+  "title": "Rdp.Vision",
+  "version": "1.0.0",
+  "websiteUrl": "https://rdp.vision/docs/api/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://rdp.vision/mcp",
+      "headers": [
+        {
+          "description": "Bearer rv_... API key, created at https://rdp.vision/profile#api",
+          "isRequired": true,
+          "isSecret": true,
+          "name": "Authorization"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Add to ~/.codex/config.toml and export RDPV_API_KEY=rv_your_key
+[mcp_servers.rdp-vision]
+url = "https://rdp.vision/mcp"
+bearer_token_env_var = "RDPV_API_KEY"

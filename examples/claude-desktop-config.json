@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "rdp-vision": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://rdp.vision/mcp", "--header", "Authorization:${RDPV_AUTH}"],
+      "env": { "RDPV_AUTH": "Bearer rv_your_key" }
+    }
+  }
+}

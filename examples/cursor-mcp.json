@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rdp-vision": {
+      "url": "https://rdp.vision/mcp",
+      "headers": { "Authorization": "Bearer rv_your_key" }
+    }
+  }
+}
