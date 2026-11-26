@@ -17,7 +17,9 @@ You ask your agent for a server, it checks the plans and your balance, orders, w
 
 - **Endpoint:** `https://rdp.vision/mcp` (Streamable HTTP, stateless)
 - **Auth:** an Rdp.Vision API key sent as `Authorization: Bearer rv_...`
-- **Registry:** listed in the official MCP registry as `vision.rdp/servers`
+- **Registry:** listed in the official MCP registry as `vision.rdp/servers` and on [Glama](https://glama.ai/mcp/connectors/vision.rdp/servers)
+
+[![Rdp.Vision MCP connector](https://glama.ai/mcp/connectors/vision.rdp/servers/badges/score.svg)](https://glama.ai/mcp/connectors/vision.rdp/servers)
 
 Nothing to install or host. This repository holds the setup for each client, the tool list and the registry manifest.
 
